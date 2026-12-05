@@ -1,0 +1,43 @@
+SOC ALERT TRIAGE LAB - INVESTIGATION REPORT
+=======================================================
+Total events analyzed: 11
+Total alerts generated: 3
+
+ALERT SUMMARY
+-------------------------------------------------------
+CRITICAL: 1
+HIGH: 1
+MEDIUM: 1
+LOW: 0
+
+DETAILED ALERTS
+-------------------------------------------------------
+Alert #1
+Severity: HIGH
+Type: Repeated Failed Logins
+Username: bob
+Source IP: 203.0.113.25
+Timestamp: 2026-11-24T08:07:00
+Details: 5 failed login attempts within 10 minutes.
+-------------------------------------------------------
+Alert #2
+Severity: CRITICAL
+Type: Successful Login After Repeated Failures
+Username: bob
+Source IP: 203.0.113.25
+Timestamp: 2026-11-24T08:08:00
+Details: Successful login after 5 failed attempts.
+-------------------------------------------------------
+Alert #3
+Severity: MEDIUM
+Type: Special Privileges Assigned
+Username: admin
+Source IP: 192.0.2.50
+Timestamp: 2026-11-24T08:15:00
+Details: Review privileged account activity.
+-------------------------------------------------------
+
+ANALYST NOTES
+These alerts are based on simulated lab data.
+Automated detection does not prove malicious activity.
+An analyst should validate context before escalation.

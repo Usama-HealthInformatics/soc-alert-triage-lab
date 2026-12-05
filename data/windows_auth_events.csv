@@ -1,0 +1,12 @@
+﻿timestamp,event_id,event_type,username,source_ip,computer,status,details
+2026-11-24T08:00:00,4624,Successful Logon,alice,192.0.2.10,WORKSTATION-01,Success,Normal interactive login
+2026-11-24T08:05:00,4625,Failed Logon,bob,203.0.113.25,WORKSTATION-02,Failure,Incorrect password
+2026-11-24T08:05:30,4625,Failed Logon,bob,203.0.113.25,WORKSTATION-02,Failure,Incorrect password
+2026-11-24T08:06:00,4625,Failed Logon,bob,203.0.113.25,WORKSTATION-02,Failure,Incorrect password
+2026-11-24T08:06:30,4625,Failed Logon,bob,203.0.113.25,WORKSTATION-02,Failure,Incorrect password
+2026-11-24T08:07:00,4625,Failed Logon,bob,203.0.113.25,WORKSTATION-02,Failure,Incorrect password
+2026-11-24T08:08:00,4624,Successful Logon,bob,203.0.113.25,WORKSTATION-02,Success,Login after repeated failures
+2026-11-24T08:15:00,4672,Special Privileges,admin,192.0.2.50,SERVER-01,Success,Special privileges assigned
+2026-11-24T08:20:00,4624,Successful Logon,charlie,192.0.2.15,WORKSTATION-03,Success,Normal interactive login
+2026-11-24T08:25:00,4625,Failed Logon,admin,198.51.100.40,SERVER-01,Failure,Incorrect password
+2026-11-24T08:25:30,4625,Failed Logon,admin,198.51.100.40,SERVER-01,Failure,Incorrect password
