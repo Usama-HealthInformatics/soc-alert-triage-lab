@@ -207,17 +207,21 @@ reports/soc\_alert\_report.txt
 ```
 
 
+## Screenshots
 
-\## Screenshots
+### 1. Analyzer Results
 
+![Analyzer Results](screenshots/01-analyzer-results.png)
 
+### 2. SOC Alert Report
 
-See the `screenshots/` folder for analyzer output, the investigation report, and automated test results.
+![SOC Alert Report](screenshots/02-soc-alert-report.png)
 
+### 3. Unit Tests
 
+![Unit Tests](screenshots/03-unit-tests.png)
 
-\## Security and Data Disclaimer
-
+## Security and Data Disclaimer
 
 
 This project uses fictional, simulated authentication events and documentation-only IP addresses. It does not collect or analyze real user credentials or production security logs.
